@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Practical Assignments</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card h3 {
+            margin-top: 0;
+            color: #2980b9;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 8px;
+        }
+        .card p {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            flex-grow: 1;
+        }
+        .btn {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background-color: #219653;
+        }
+        #console-container {
+            background: #2c3e50;
+            color: #1abc9c;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+            min-height: 150px;
+        }
+        #console-container h3 {
+            margin-top: 0;
+            color: #ecf0f1;
+        }
+        #output {
+            white-space: pre-line;
+            font-family: 'Courier New', Courier, monospace;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>JavaScript Programming Tasks</h1>
+    
+    <div class="grid">
+        <div class="card">
+            <h3>1. Employee Info</h3>
+            <p>Details collection & bonus eligibility using Objects and If-Else.</p>
+            <button class="btn" onclick="runTask1()">Run Task</button>
+        </div>
+
+        <div class="card">
+            <h3>2. Supermarket Billing</h3>
+            <p>Calculate total bill with a 10% discount for orders over 5000.</p>
+            <button class="btn" onclick="runTask2()">Run Task</button>
+        </div>
+
+        <div class="card">
+            <h3>3. Student Result Portal</h3>
+            <p>Grade categorization (A, B, C, Fail) using an Else-If ladder.</p>
+            <button class="btn" onclick="runTask3()">Run Task</button>
+        </div>
+
+        <div class="card">
+            <h3>4. Bank ATM Eligibility</h3>
+            <p>Validates account balances against withdrawal requests.</p>
+            <button class="btn" onclick="runTask4()">Run Task</button>
+        </div>
+
+        <div class="card">
+            <h3>5. Login Validation</h3>
+            <p>Checks credentials against stored values using logical AND (&&).</p>
+            <button class="btn" onclick="runTask5()">Run Task</button>
+        </div>
+
+        <div class="card">
+            <h3>6. Online Food Order</h3>
+            <p>Array operations and iteration using the for...of loop.</p>
+            <button class="btn" onclick="runTask6()">Run Task</button>
+        </div>
+
+        <div class="card">
+            <h3>7. Employee Directory</h3>
+            <p>Iterates through object keys and values using a for...in loop.</p>
+            <button class="btn" onclick="runTask7()">Run Task</button>
+        </div>
+
+        <div class="card">
+            <h3>8. Traffic Signal System</h3>
+            <p>Simulates traffic instructions using a Switch statement.</p>
+            <button class="btn" onclick="runTask8()">Run Task</button>
+        </div>
+
+        <div class="card">
+            <h3>9. Age Category</h3>
+            <p>Classifies age into Child, Teenager, Adult, or Senior Citizen.</p>
+            <button class="btn" onclick="runTask9()">Run Task</button>
+        </div>
+
+        <div class="card">
+            <h3>10. Employee Attendance</h3>
+            <p>Outputs dynamic attendance status using a Ternary Operator.</p>
+            <button class="btn" onclick="runTask10()">Run Task</button>
+        </div>
+    </div>
+
+    <div id="console-container">
+        <h3>Output Window:</h3>
+        <div id="output">Click a button above to run a task...</div>
+    </div>
+</div>
+
+<script src="javascript.js"></script>
+</body>
+</html>
